@@ -1,0 +1,1034 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Class One Advisors — Strategic Advisory for Regulated Trade and Global Supply Chains</title>
+<meta name="description" content="Class One Advisors. Strategic advisory at the intersection of international trade, regulatory compliance and operational execution in highly controlled industries." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=Italiana&display=swap" rel="stylesheet" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink:      '#07090F',
+          'ink-2':  '#0C1018',
+          'ink-3':  '#11161F',
+          line:     '#1E2532',
+          bone:     '#EFE9DA',
+          'bone-2': '#C7C0AE',
+          mute:     '#7A7464',
+          gold:     '#C9A86A',
+          'gold-2': '#8C7548',
+          'gold-3': '#E7CD93',
+        },
+        fontFamily: {
+          serif:   ['"Cormorant Garamond"', 'Georgia', 'serif'],
+          display: ['Italiana', '"Cormorant Garamond"', 'serif'],
+          sans:    ['Inter', 'system-ui', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  html, body { background: #07090F; }
+  body { font-family: 'Inter', system-ui, sans-serif; color: #EFE9DA; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  .font-display { font-family: 'Italiana', 'Cormorant Garamond', serif; font-weight: 400; letter-spacing: 0.005em; }
+  .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+  .eyebrow { font-family: 'Inter', sans-serif; font-weight: 500; letter-spacing: 0.34em; text-transform: uppercase; font-size: 11px; color: #C9A86A; }
+
+  /* ========== Gold gradient text ========== */
+  .gold-grad {
+    background: linear-gradient(120deg, #E7CD93 0%, #C9A86A 35%, #8C7548 60%, #E7CD93 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    background-size: 200% auto;
+    animation: shine 8s linear infinite;
+  }
+  @keyframes shine { to { background-position: 200% center; } }
+
+  /* ========== Grain ========== */
+  .grain::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .045; z-index: 1;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    mix-blend-mode: overlay;
+  }
+
+  /* ========== Hairline ========== */
+  .hairline { background: linear-gradient(90deg, rgba(201,168,106,0) 0%, rgba(201,168,106,.6) 50%, rgba(201,168,106,0) 100%); height: 1px; }
+
+  /* ========== Hero atmosphere ========== */
+  .hero-bg {
+    background:
+      radial-gradient(60% 80% at 80% 10%, rgba(201,168,106,0.14) 0%, rgba(201,168,106,0) 60%),
+      radial-gradient(50% 70% at 5% 90%, rgba(60,90,140,0.12) 0%, rgba(60,90,140,0) 60%),
+      linear-gradient(180deg, #07090F 0%, #0A0F18 100%);
+  }
+  .orb { position: absolute; border-radius: 999px; filter: blur(80px); opacity: 0.55; pointer-events: none; }
+  .orb-1 { width: 520px; height: 520px; background: radial-gradient(circle, #C9A86A 0%, transparent 60%); top: -120px; right: -80px; animation: float1 18s ease-in-out infinite; }
+  .orb-2 { width: 420px; height: 420px; background: radial-gradient(circle, #3a5a8c 0%, transparent 60%); bottom: -100px; left: -60px; animation: float2 22s ease-in-out infinite; }
+  .orb-3 { width: 320px; height: 320px; background: radial-gradient(circle, #8C7548 0%, transparent 70%); top: 40%; left: 30%; animation: float3 26s ease-in-out infinite; opacity: 0.4; }
+  @keyframes float1 { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(-40px, 60px) scale(1.08); } }
+  @keyframes float2 { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(60px, -40px) scale(1.1); } }
+  @keyframes float3 { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(80px, -60px) scale(0.9); } }
+
+  /* ========== Particle dust ========== */
+  .dust { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 1; }
+  .dust span {
+    position: absolute; width: 2px; height: 2px; background: #E7CD93; border-radius: 999px;
+    box-shadow: 0 0 6px #E7CD93; opacity: 0;
+    animation: rise linear infinite;
+  }
+  @keyframes rise {
+    0%   { transform: translateY(20px); opacity: 0; }
+    20%  { opacity: 0.9; }
+    100% { transform: translateY(-110vh); opacity: 0; }
+  }
+
+  /* ========== Compass ========== */
+  .compass-rotate { animation: spin 80s linear infinite; transform-origin: 50% 50%; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* ========== Headline reveal ========== */
+  .reveal-line { overflow: hidden; }
+  .reveal-line > span {
+    display: inline-block; transform: translateY(110%); opacity: 0;
+    transition: transform 1.1s cubic-bezier(.2,.8,.2,1), opacity 1.1s ease;
+  }
+  .ready .reveal-line > span { transform: translateY(0); opacity: 1; }
+  .ready .delay-1 > span { transition-delay: 0.10s; }
+  .ready .delay-2 > span { transition-delay: 0.25s; }
+  .ready .delay-3 > span { transition-delay: 0.40s; }
+  .ready .delay-4 > span { transition-delay: 0.55s; }
+  .ready .delay-5 > span { transition-delay: 0.70s; }
+
+  /* ========== Buttons ========== */
+  .btn-primary {
+    position: relative; overflow: hidden; isolation: isolate;
+    display: inline-flex; align-items: center; gap: .75rem;
+    padding: 16px 30px; border: 1px solid #C9A86A; color: #EFE9DA;
+    font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase; font-weight: 500;
+    transition: color .5s ease;
+  }
+  .btn-primary::before {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background: linear-gradient(120deg, #E7CD93, #C9A86A 50%, #8C7548);
+    transform: translateX(-101%); transition: transform .55s cubic-bezier(.7,0,.2,1);
+  }
+  .btn-primary:hover { color: #07090F; }
+  .btn-primary:hover::before { transform: translateX(0); }
+
+  .btn-ghost {
+    display: inline-flex; align-items: center; gap: .65rem;
+    color: #C7C0AE; font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase; font-weight: 500;
+    border-bottom: 1px solid rgba(201,168,106,0.45); padding-bottom: 4px;
+    transition: color .3s ease, letter-spacing .35s ease;
+  }
+  .btn-ghost:hover { color: #EFE9DA; letter-spacing: 0.36em; }
+
+  /* ========== Numerals ========== */
+  .num { font-family: 'Cormorant Garamond', serif; font-style: italic; color: #C9A86A; font-weight: 400; }
+
+  /* ========== Marquee ========== */
+  @keyframes marquee   { from { transform: translateX(0); }    to { transform: translateX(-50%); } }
+  @keyframes marquee-r { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+  .marquee-track   { animation: marquee   55s linear infinite; }
+  .marquee-track-r { animation: marquee-r 70s linear infinite; }
+
+  /* ========== Capability cards ========== */
+  .cap-card {
+    position: relative; transition: transform .6s cubic-bezier(.2,.8,.2,1), border-color .6s ease;
+    transform-style: preserve-3d;
+  }
+  .cap-card::after {
+    content: ""; position: absolute; inset: 0; border: 1px solid transparent; pointer-events: none;
+    transition: border-color .5s ease;
+  }
+  .cap-card::before {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(135deg, rgba(201,168,106,0.08), rgba(201,168,106,0) 60%);
+    opacity: 0; transition: opacity .6s ease;
+  }
+  .cap-card:hover { border-color: rgba(201,168,106,0.5); }
+  .cap-card:hover::before { opacity: 1; }
+  .cap-card:hover .cap-icon { transform: scale(1.08) rotate(8deg); color: #E7CD93; }
+  .cap-icon { transition: transform .8s cubic-bezier(.2,.8,.2,1), color .5s ease; }
+
+  /* ========== Reveal on scroll ========== */
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity 1s ease, transform 1s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* ========== Animated divider line ========== */
+  .draw-line { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 2s ease; }
+  .in .draw-line { stroke-dashoffset: 0; }
+
+  /* ========== Side rail ========== */
+  .side-rail {
+    position: fixed; top: 50%; left: 24px; transform: translateY(-50%) rotate(-90deg);
+    transform-origin: left center; z-index: 40;
+    font-size: 10px; letter-spacing: 0.4em; text-transform: uppercase; color: #7A7464;
+    display: flex; align-items: center; gap: 18px;
+    pointer-events: none;
+  }
+  .side-rail .dot { width: 4px; height: 4px; background: #C9A86A; border-radius: 999px; }
+
+  /* ========== Top progress bar ========== */
+  .progress-top {
+    position: fixed; top: 0; left: 0; height: 2px; z-index: 70;
+    background: linear-gradient(90deg, #8C7548, #C9A86A, #E7CD93);
+    width: 0%;
+  }
+
+  /* ========== Preloader ========== */
+  .preloader {
+    position: fixed; inset: 0; background: #07090F; z-index: 100;
+    display: flex; align-items: center; justify-content: center;
+    transition: opacity .9s ease, visibility .9s ease;
+  }
+  .preloader.gone { opacity: 0; visibility: hidden; }
+  .pre-stack { display: flex; flex-direction: column; align-items: center; gap: 28px; }
+  .pre-mark { width: 52px; height: 52px; transform: rotate(45deg); }
+  .pre-mark svg { width: 100%; height: 100%; display: block; }
+  .pre-name {
+    font-family: 'Italiana', 'Cormorant Garamond', serif;
+    font-size: 22px; letter-spacing: 0.45em; padding-left: 0.45em;
+    white-space: nowrap; color: #EFE9DA;
+    opacity: 0; animation: fadeIn 1.2s .9s ease forwards;
+  }
+  .pre-sub  {
+    font-family: 'Inter', sans-serif;
+    font-size: 9px; letter-spacing: 0.45em; padding-left: 0.45em;
+    white-space: nowrap; text-transform: uppercase; color: #C9A86A;
+    opacity: 0; animation: fadeIn 1.2s 1.2s ease forwards;
+    margin-top: -12px;
+  }
+  @keyframes fadeIn { to { opacity: 1; } }
+  .draw-mark { stroke-dasharray: 200; stroke-dashoffset: 200; animation: drawIn 1.2s .2s ease forwards; }
+  @keyframes drawIn { to { stroke-dashoffset: 0; } }
+
+  /* ========== Floating labels ========== */
+  .field { position: relative; }
+  .field input, .field textarea, .field select {
+    width: 100%; background: transparent; border: none; border-bottom: 1px solid #1E2532;
+    padding: 22px 0 10px; color: #EFE9DA; font-size: 15px;
+    outline: none; transition: border-color .35s ease;
+  }
+  .field input:focus, .field textarea:focus, .field select:focus { border-color: #C9A86A; }
+  .field label {
+    position: absolute; left: 0; top: 22px; pointer-events: none;
+    font-size: 13px; color: #7A7464;
+    transition: all .35s cubic-bezier(.2,.8,.2,1);
+  }
+  .field input:focus + label,
+  .field input:not(:placeholder-shown) + label,
+  .field textarea:focus + label,
+  .field textarea:not(:placeholder-shown) + label,
+  .field.has-value label,
+  .field select:focus + label {
+    top: 0; font-size: 10px; letter-spacing: 0.32em; text-transform: uppercase; color: #C9A86A;
+  }
+
+  /* ========== Star/diamond marker ========== */
+  .diamond {
+    display: inline-block; width: 26px; height: 26px; border: 1px solid rgba(201,168,106,0.7);
+    transform: rotate(45deg); position: relative;
+  }
+  .diamond::after { content: ""; position: absolute; inset: 4px; border: 1px solid rgba(201,168,106,0.45); }
+
+  /* ========== Quote flourish ========== */
+  .quote-mark {
+    font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500;
+    font-size: 160px; line-height: 1; color: rgba(201,168,106,0.18);
+  }
+
+  /* ========== Section number badge ========== */
+  .sec-badge {
+    display: inline-flex; align-items: center; gap: 12px;
+    font-size: 10px; letter-spacing: 0.4em; text-transform: uppercase; color: #C9A86A;
+  }
+  .sec-badge .bar { width: 28px; height: 1px; background: #C9A86A; }
+
+  /* utilities */
+  .container-x { max-width: 1320px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+  @media (min-width: 768px) { .container-x { padding-left: 56px; padding-right: 56px; } }
+  ::selection { background: #C9A86A; color: #07090F; }
+
+  /* Horizontal animated underline links */
+  .hover-line { position: relative; }
+  .hover-line::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 1px; background: #C9A86A;
+    transform-origin: right; transform: scaleX(0); transition: transform .5s cubic-bezier(.2,.8,.2,1);
+  }
+  .hover-line:hover::after { transform-origin: left; transform: scaleX(1); }
+</style>
+</head>
+<body>
+
+<!-- ============================== PRELOADER ============================== -->
+<div class="preloader" id="preloader">
+  <div class="pre-stack">
+    <div class="pre-mark">
+      <svg viewBox="0 0 80 80" fill="none">
+        <rect x="6" y="6" width="68" height="68" stroke="#C9A86A" stroke-width="0.8" class="draw-mark" pathLength="200"/>
+        <rect x="20" y="20" width="40" height="40" stroke="#C9A86A" stroke-width="0.6" class="draw-mark" pathLength="200" style="animation-delay:.6s"/>
+      </svg>
+    </div>
+    <div class="pre-name">CLASS ONE ADVISORS</div>
+    <div class="pre-sub">— Established · Confidential —</div>
+  </div>
+</div>
+
+<!-- ============================== TOP PROGRESS ============================== -->
+<div class="progress-top" id="progress"></div>
+
+<!-- ============================== SIDE RAIL ============================== -->
+<div class="side-rail">
+  <span>Confidential</span><span class="dot"></span>
+  <span>Established</span><span class="dot"></span>
+  <span>Strategic Counsel</span>
+</div>
+
+<!-- ============================== NAV ============================== -->
+<header class="fixed top-0 left-0 right-0 z-50">
+  <div class="backdrop-blur-md bg-ink/70 border-b border-white/5">
+    <div class="container-x h-[78px] flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3 group">
+        <span class="diamond"></span>
+        <span class="flex flex-col leading-none">
+          <span class="font-display text-[22px] tracking-[0.08em] text-bone">CLASS ONE</span>
+          <span class="text-[9px] tracking-[0.4em] uppercase text-gold mt-1">— Advisors —</span>
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-10 text-[11px] tracking-[0.28em] uppercase text-bone-2">
+        <a href="#capabilities" class="hover-line transition-colors">Capabilities</a>
+        <a href="#approach" class="hover-line transition-colors">Approach</a>
+        <a href="#positioning" class="hover-line transition-colors">Positioning</a>
+        <a href="#engagement" class="hover-line transition-colors">Engagement</a>
+        <a href="#contact" class="hover-line transition-colors">Contact</a>
+      </nav>
+
+      <a href="#contact" class="hidden md:inline-flex items-center gap-2 text-[10px] tracking-[0.34em] uppercase text-bone border border-gold/60 px-5 py-3 hover:bg-gold hover:text-ink transition-all duration-500">
+        Confidential Inquiry
+        <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ============================== HERO ============================== -->
+<section id="top" class="relative hero-bg grain min-h-[100vh] flex items-end pt-32 pb-20 overflow-hidden">
+  <!-- Floating orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <!-- Particle dust -->
+  <div class="dust" id="dust"></div>
+
+  <!-- Compass -->
+  <div class="hidden md:block absolute top-[14%] right-[5%] w-[480px] h-[480px] opacity-[0.10] pointer-events-none" id="compass">
+    <svg viewBox="0 0 200 200" class="w-full h-full text-gold compass-rotate">
+      <circle cx="100" cy="100" r="98" fill="none" stroke="currentColor" stroke-width="0.3"/>
+      <circle cx="100" cy="100" r="78" fill="none" stroke="currentColor" stroke-width="0.3"/>
+      <circle cx="100" cy="100" r="58" fill="none" stroke="currentColor" stroke-width="0.3"/>
+      <circle cx="100" cy="100" r="38" fill="none" stroke="currentColor" stroke-width="0.3"/>
+      <g stroke="currentColor" stroke-width="0.3">
+        <line x1="100" y1="2" x2="100" y2="198"/>
+        <line x1="2" y1="100" x2="198" y2="100"/>
+        <line x1="30" y1="30" x2="170" y2="170"/>
+        <line x1="170" y1="30" x2="30" y2="170"/>
+      </g>
+      <polygon points="100,18 105,100 100,182 95,100" fill="currentColor" opacity="0.7"/>
+      <text x="100" y="14" font-family="Italiana" font-size="9" fill="currentColor" text-anchor="middle">N</text>
+      <text x="100" y="194" font-family="Italiana" font-size="9" fill="currentColor" text-anchor="middle">S</text>
+      <text x="190" y="103" font-family="Italiana" font-size="9" fill="currentColor" text-anchor="middle">E</text>
+      <text x="10"  y="103" font-family="Italiana" font-size="9" fill="currentColor" text-anchor="middle">W</text>
+    </svg>
+  </div>
+
+  <div class="relative z-10 container-x w-full" id="hero-content">
+    <!-- Top meta line -->
+    <div class="flex items-center justify-between mb-20 text-[10px] tracking-[0.4em] uppercase text-mute">
+      <div class="flex items-center gap-3">
+        <span class="w-10 h-px bg-gold/60"></span>
+        <span>File №&nbsp;C / 01 — Strategic Advisory</span>
+      </div>
+      <div class="hidden md:flex items-center gap-6">
+        <span>Geneva · Singapore · Dubai</span>
+        <span class="text-gold/80">By referral</span>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-12 gap-y-12">
+      <div class="col-span-12">
+        <p class="eyebrow mb-10">— Class One Advisors —</p>
+
+        <h1 class="font-display text-bone text-[34px] sm:text-[48px] md:text-[64px] lg:text-[80px] leading-[1.02] tracking-[-0.01em]">
+          <span class="reveal-line block delay-1"><span>Strategic advisory</span></span>
+          <span class="reveal-line block delay-2"><span>for <em class="italic gold-grad">regulated trade</em></span></span>
+          <span class="reveal-line block delay-3"><span>&amp; global supply chains.</span></span>
+        </h1>
+      </div>
+
+      <div class="col-span-12 lg:col-span-9 lg:col-start-4 mt-12">
+        <div class="reveal-line delay-4 max-w-2xl"><span>
+          <p class="text-bone-2 text-lg md:text-xl leading-relaxed font-light">
+            We operate at the intersection of international trade, regulatory compliance and operational execution
+            in highly controlled industries —
+            <span class="text-bone">advising organizations that cannot afford error.</span>
+          </p>
+        </span></div>
+
+        <div class="reveal-line delay-5 mt-12"><span>
+          <div class="flex flex-wrap items-center gap-10">
+            <a href="#contact" class="btn-primary">
+              Request a Confidential Conversation
+              <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#capabilities" class="btn-ghost">View Capabilities</a>
+          </div>
+        </span></div>
+      </div>
+    </div>
+
+    <!-- Bottom hero band -->
+    <div class="mt-28 pt-10 border-t border-line/70 grid grid-cols-2 md:grid-cols-4 gap-10 text-bone-2">
+      <div>
+        <div class="flex items-baseline gap-2">
+          <span class="num text-5xl" data-count="07">00</span>
+          <span class="text-gold text-xs">/yr</span>
+        </div>
+        <div class="text-[10px] tracking-[0.34em] uppercase text-mute mt-3 mb-2">Mandates accepted</div>
+        <p class="text-sm leading-relaxed">A deliberately limited intake — by qualification only.</p>
+      </div>
+      <div>
+        <div class="flex items-baseline gap-2">
+          <span class="num text-5xl" data-count="14">00</span>
+          <span class="text-gold text-xs">jurisdictions</span>
+        </div>
+        <div class="text-[10px] tracking-[0.34em] uppercase text-mute mt-3 mb-2">Active footprint</div>
+        <p class="text-sm leading-relaxed">From Asia origin markets to European and Gulf destinations.</p>
+      </div>
+      <div>
+        <div class="flex items-baseline gap-2">
+          <span class="num text-5xl" data-count="100">000</span>
+          <span class="text-gold text-xs">% confidential</span>
+        </div>
+        <div class="text-[10px] tracking-[0.34em] uppercase text-mute mt-3 mb-2">Standard of practice</div>
+        <p class="text-sm leading-relaxed">No published case work, no client names, ever.</p>
+      </div>
+      <div>
+        <div class="flex items-baseline gap-2">
+          <span class="num text-5xl" data-count="20">00</span>
+          <span class="text-gold text-xs">+ years</span>
+        </div>
+        <div class="text-[10px] tracking-[0.34em] uppercase text-mute mt-3 mb-2">Field track record</div>
+        <p class="text-sm leading-relaxed">Operators who have closed in the markets we serve.</p>
+      </div>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-mute">
+      <span class="text-[9px] tracking-[0.5em] uppercase">Scroll</span>
+      <span class="block w-px h-10 bg-gradient-to-b from-gold to-transparent"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== TRUST MARQUEE ============================== -->
+<section class="border-y border-line/70 bg-ink-2/60 overflow-hidden relative grain">
+  <div class="container-x py-10 relative">
+    <div class="flex items-center gap-10 mb-6 opacity-80">
+      <span class="shrink-0 text-[10px] tracking-[0.4em] uppercase text-mute">Operational footprint</span>
+      <div class="flex-1 overflow-hidden relative">
+        <div class="marquee-track flex gap-14 whitespace-nowrap font-display text-3xl md:text-4xl text-bone">
+          <span>Geneva</span><span class="text-gold">✦</span>
+          <span>Singapore</span><span class="text-gold">✦</span>
+          <span>Dubai</span><span class="text-gold">✦</span>
+          <span>Hong Kong</span><span class="text-gold">✦</span>
+          <span>Shenzhen</span><span class="text-gold">✦</span>
+          <span>Rotterdam</span><span class="text-gold">✦</span>
+          <span>São Paulo</span><span class="text-gold">✦</span>
+          <span>Mexico City</span><span class="text-gold">✦</span>
+          <span>Istanbul</span><span class="text-gold">✦</span>
+          <span>Madrid</span><span class="text-gold">✦</span>
+          <span>Geneva</span><span class="text-gold">✦</span>
+          <span>Singapore</span><span class="text-gold">✦</span>
+          <span>Dubai</span><span class="text-gold">✦</span>
+          <span>Hong Kong</span><span class="text-gold">✦</span>
+          <span>Shenzhen</span><span class="text-gold">✦</span>
+          <span>Rotterdam</span><span class="text-gold">✦</span>
+          <span>São Paulo</span><span class="text-gold">✦</span>
+          <span>Mexico City</span><span class="text-gold">✦</span>
+          <span>Istanbul</span><span class="text-gold">✦</span>
+          <span>Madrid</span><span class="text-gold">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex-1 overflow-hidden relative opacity-60">
+      <div class="marquee-track-r flex gap-14 whitespace-nowrap font-display italic text-xl text-bone-2">
+        <span>Sourcing</span><span class="text-gold">·</span>
+        <span>Compliance Architecture</span><span class="text-gold">·</span>
+        <span>Logistics Intelligence</span><span class="text-gold">·</span>
+        <span>Market Entry</span><span class="text-gold">·</span>
+        <span>Negotiation</span><span class="text-gold">·</span>
+        <span>Risk Posture</span><span class="text-gold">·</span>
+        <span>Sourcing</span><span class="text-gold">·</span>
+        <span>Compliance Architecture</span><span class="text-gold">·</span>
+        <span>Logistics Intelligence</span><span class="text-gold">·</span>
+        <span>Market Entry</span><span class="text-gold">·</span>
+        <span>Negotiation</span><span class="text-gold">·</span>
+        <span>Risk Posture</span><span class="text-gold">·</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== APPROACH ============================== -->
+<section id="approach" class="py-32 md:py-44 relative">
+  <!-- Animated drawing line -->
+  <svg class="absolute left-1/2 -translate-x-1/2 top-0 h-32 w-px" viewBox="0 0 1 100" preserveAspectRatio="none">
+    <line x1="0.5" y1="0" x2="0.5" y2="100" stroke="#C9A86A" stroke-width="1" class="draw-line" pathLength="1"/>
+  </svg>
+
+  <div class="container-x">
+    <div class="grid grid-cols-12 gap-y-16">
+      <div class="col-span-12 md:col-span-4">
+        <p class="sec-badge mb-8"><span class="bar"></span> 01 — Method</p>
+        <h2 class="font-display text-bone text-3xl md:text-5xl leading-[1.05] tracking-tight">
+          Our approach is <em class="italic gold-grad">not theoretical</em>.
+        </h2>
+      </div>
+      <div class="col-span-12 md:col-span-7 md:col-start-6">
+        <div class="space-y-8 text-bone-2 text-lg leading-relaxed font-light">
+          <p>
+            We are involved <span class="text-bone">directly in the structuring, negotiation and execution</span>
+            of complex operations at a global scale, with specialization in civil-use materials subject to strict regulation.
+          </p>
+          <p>
+            Class One Advisors is not retained for opinions. We are retained when an organization needs
+            outcomes — and the operational record to defend them.
+          </p>
+          <div class="hairline my-12"></div>
+          <div class="grid grid-cols-2 gap-x-10 gap-y-10">
+            <div>
+              <p class="num text-3xl mb-2">i.</p>
+              <p class="text-[10px] tracking-[0.34em] uppercase text-gold mb-3">Field-led</p>
+              <p class="text-sm text-bone-2 leading-relaxed">Senior partners present in origin and destination markets — not desk-bound.</p>
+            </div>
+            <div>
+              <p class="num text-3xl mb-2">ii.</p>
+              <p class="text-[10px] tracking-[0.34em] uppercase text-gold mb-3">Mandate-bound</p>
+              <p class="text-sm text-bone-2 leading-relaxed">We commit only where we can produce a measurable, defensible advantage.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CAPABILITIES ============================== -->
+<section id="capabilities" class="py-32 md:py-40 bg-ink-2/60 border-y border-line/70 relative grain">
+  <div class="container-x relative">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-20 gap-10">
+      <div class="max-w-2xl">
+        <p class="sec-badge mb-8"><span class="bar"></span> 02 — Capabilities</p>
+        <h2 class="font-display text-bone text-3xl md:text-5xl leading-[1.05] tracking-tight">
+          Four disciplines.<br />
+          <em class="italic gold-grad">One operating standard.</em>
+        </h2>
+      </div>
+      <p class="text-bone-2 text-base leading-relaxed font-light max-w-md">
+        Each capability is delivered by partners with direct operational track record.
+        Engagements are integrated — never delegated to external desks.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-line">
+      <!-- 01 -->
+      <article class="cap-card bg-ink p-10 md:p-14 group" data-tilt>
+        <div class="flex items-start justify-between mb-12 relative">
+          <span class="num text-2xl">№ 01</span>
+          <svg class="w-12 h-12 text-gold/70 cap-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="0.7">
+            <circle cx="24" cy="24" r="22"/>
+            <circle cx="24" cy="24" r="14"/>
+            <path d="M24 2v44M2 24h44"/>
+            <circle cx="24" cy="24" r="2.5" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3 class="font-display text-bone text-2xl md:text-[30px] leading-tight mb-5 relative">
+          Global Sourcing &amp; <em class="italic">Direct Factory Access</em>
+        </h3>
+        <p class="text-bone-2 leading-relaxed font-light relative">
+          Direct relationships with strategic manufacturers across Asia and other key markets.
+          Structured negotiation to secure advantage in price, quality and continuity of supply.
+        </p>
+        <ul class="mt-10 space-y-3 text-sm text-mute relative">
+          <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold"></span> Tier-1 origin diligence and capacity vetting</li>
+          <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold"></span> Multi-year framework agreements</li>
+          <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold"></span> Specification &amp; quality governance</li>
+        </ul>
+      </article>
+
+      <!-- 02 -->
+      <article class="cap-card bg-ink p-10 md:p-14" data-tilt>
+        <div class="flex items-start justify-between mb-12 relative">
+          <span class="num text-2xl">№ 02</span>
+          <svg class="w-12 h-12 text-gold/70 cap-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="0.7">
+            <path d="M24 3l18 7v12c0 12-8 20-18 23-10-3-18-11-18-23V10z"/>
+            <path d="M16 24l6 6 12-12"/>
+          </svg>
+        </div>
+        <h3 class="font-display text-bone text-2xl md:text-[30px] leading-tight mb-5 relative">
+          Regulatory Strategy &amp; <em class="italic">Compliance Architecture</em>
+        </h3>
+        <p class="text-bone-2 leading-relaxed font-light relative">
+          Operating structures designed in alignment with local and international frameworks.
+          We anticipate regulatory exposure before it becomes a problem.
+        </p>
+        <ul class="mt-10 space-y-3 text-sm text-mute relative">
+          <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold"></span> Jurisdictional structuring &amp; licensing</li>
+          <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold"></span> Sanctions &amp; export-control posture</li>
+          <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold"></span> Counterparty &amp; KYC architecture</li>
+        </ul>
+      </article>
+
+      <!-- 03 -->
+      <article class="cap-card bg-ink p-10 md:p-14" data-tilt>
+        <div class="flex items-start justify-between mb-12 relative">
+          <span class="num text-2xl">№ 03</span>
+          <svg class="w-12 h-12 text-gold/70 cap-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="0.7">
+            <path d="M3 30h10l4-8h14l4 8h10"/>
+            <path d="M8 30v8h32v-8"/>
+            <circle cx="14" cy="38" r="3"/>
+            <circle cx="34" cy="38" r="3"/>
+            <path d="M17 22l3-12h8l3 12"/>
+          </svg>
+        </div>
+        <h3 class="font-display text-bone text-2xl md:text-[30px] leading-tight mb-5 relative">
+          Logistics Intelligence &amp; <em class="italic">Execution</em>
+        </h3>
+        <p class="text-bone-2 leading-relaxed font-light relative">
+          Optimization of routes, costs and lead-times across complex supply chains —
+          coordinated end-to-end, from origin to final destination.
+        </p>
+        <ul class="mt-10 space-y-3 text-sm text-mute relative">
+          <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold"></span> Routing &amp; modal strategy under regulation</li>
+          <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold"></span> Bonded warehousing &amp; transit corridors</li>
+          <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold"></span> Real-time chain-of-custody oversight</li>
+        </ul>
+      </article>
+
+      <!-- 04 -->
+      <article class="cap-card bg-ink p-10 md:p-14" data-tilt>
+        <div class="flex items-start justify-between mb-12 relative">
+          <span class="num text-2xl">№ 04</span>
+          <svg class="w-12 h-12 text-gold/70 cap-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="0.7">
+            <circle cx="24" cy="24" r="20"/>
+            <ellipse cx="24" cy="24" rx="8" ry="20"/>
+            <path d="M4 24h40M24 4v40"/>
+          </svg>
+        </div>
+        <h3 class="font-display text-bone text-2xl md:text-[30px] leading-tight mb-5 relative">
+          Market Entry &amp; <em class="italic">Expansion Strategy</em>
+        </h3>
+        <p class="text-bone-2 leading-relaxed font-light relative">
+          Structured operations for organizations entering — or scaling within — markets
+          defined by high regulatory complexity and limited margin for error.
+        </p>
+        <ul class="mt-10 space-y-3 text-sm text-mute relative">
+          <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold"></span> Entry feasibility &amp; thesis validation</li>
+          <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold"></span> Local partnership &amp; license routing</li>
+          <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold"></span> Phase-in operating model &amp; governance</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== POSITIONING ============================== -->
+<section id="positioning" class="py-32 md:py-48 relative overflow-hidden">
+  <div class="absolute inset-0 pointer-events-none opacity-50">
+    <svg viewBox="0 0 1440 600" class="w-full h-full" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="lg" x1="0" x2="1" y1="0" y2="0">
+          <stop offset="0" stop-color="#C9A86A" stop-opacity="0"/>
+          <stop offset="0.5" stop-color="#C9A86A" stop-opacity="0.5"/>
+          <stop offset="1" stop-color="#C9A86A" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <path d="M-50 320 C 300 220, 600 420, 900 280 S 1500 320, 1500 320" stroke="url(#lg)" stroke-width="0.6" fill="none"/>
+      <path d="M-50 360 C 300 260, 600 460, 900 320 S 1500 360, 1500 360" stroke="url(#lg)" stroke-width="0.4" fill="none"/>
+      <path d="M-50 280 C 300 380, 600 220, 900 360 S 1500 260, 1500 260" stroke="url(#lg)" stroke-width="0.3" fill="none"/>
+    </svg>
+  </div>
+
+  <div class="relative container-x">
+    <div class="grid grid-cols-12 gap-y-12">
+      <div class="col-span-12 md:col-span-5">
+        <p class="sec-badge mb-8"><span class="bar"></span> 03 — Positioning</p>
+        <p class="font-display italic gold-grad text-xl mb-6">— A note on selection —</p>
+        <p class="text-bone-2 max-w-sm leading-relaxed text-sm">
+          We are not in volume. We are in fit. The implication shapes how we work,
+          who we accept, and what we promise.
+        </p>
+        <div class="hairline mt-12 w-3/4"></div>
+      </div>
+
+      <div class="col-span-12 md:col-span-7">
+        <h2 class="font-display text-bone text-3xl md:text-[44px] leading-[1.1] tracking-tight">
+          We work with a <em class="italic gold-grad">limited</em> number of clients,
+          and engage only where we can generate a real, measurable advantage.
+        </h2>
+        <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-10">
+          <div>
+            <p class="text-[10px] tracking-[0.34em] uppercase text-gold mb-3">— Network —</p>
+            <p class="text-bone-2 text-sm leading-relaxed">A relationship architecture that cannot be assembled on demand.</p>
+          </div>
+          <div>
+            <p class="text-[10px] tracking-[0.34em] uppercase text-gold mb-3">— On-the-ground —</p>
+            <p class="text-bone-2 text-sm leading-relaxed">Operators who have closed transactions in the markets we serve.</p>
+          </div>
+          <div>
+            <p class="text-[10px] tracking-[0.34em] uppercase text-gold mb-3">— Execution —</p>
+            <p class="text-bone-2 text-sm leading-relaxed">A strategic partner — not an external consultant.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ENGAGEMENT ============================== -->
+<section id="engagement" class="py-28 md:py-36 bg-ink-2/60 border-y border-line/70 relative">
+  <div class="container-x">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-20 gap-10">
+      <div>
+        <p class="sec-badge mb-8"><span class="bar"></span> 04 — Engagement</p>
+        <h2 class="font-display text-bone text-3xl md:text-5xl leading-[1.05] tracking-tight max-w-2xl">
+          Every project is treated under <em class="italic gold-grad">strict confidentiality</em>.
+        </h2>
+      </div>
+      <p class="text-bone-2 max-w-md leading-relaxed font-light">
+        Initial conversations are handled directly between partners and principals.
+        We do not publish case studies, client names, or transaction detail.
+      </p>
+    </div>
+
+    <!-- Timeline -->
+    <div class="relative">
+      <div class="hidden md:block absolute left-0 right-0 top-[44px] h-px bg-line"></div>
+      <div class="hidden md:block absolute left-0 top-[44px] h-px bg-gradient-to-r from-gold via-gold-3 to-transparent" id="timelineFill" style="width: 0%"></div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-px relative">
+        <div class="relative pt-0 md:pt-16">
+          <div class="hidden md:block absolute left-0 top-[36px] w-4 h-4 -translate-y-1/2 rotate-45 border border-gold bg-ink"></div>
+          <p class="num text-3xl mb-4">I.</p>
+          <p class="text-[10px] tracking-[0.34em] uppercase text-gold mb-3">— Qualification —</p>
+          <p class="text-bone-2 text-sm leading-relaxed pr-4">A direct introduction or referral. We assess fit before any discussion of substance.</p>
+        </div>
+        <div class="relative pt-0 md:pt-16">
+          <div class="hidden md:block absolute left-0 top-[36px] w-4 h-4 -translate-y-1/2 rotate-45 border border-gold bg-ink"></div>
+          <p class="num text-3xl mb-4">II.</p>
+          <p class="text-[10px] tracking-[0.34em] uppercase text-gold mb-3">— Brief —</p>
+          <p class="text-bone-2 text-sm leading-relaxed pr-4">A confidential briefing under NDA. The mandate, jurisdictions and constraints are documented.</p>
+        </div>
+        <div class="relative pt-0 md:pt-16">
+          <div class="hidden md:block absolute left-0 top-[36px] w-4 h-4 -translate-y-1/2 rotate-45 border border-gold bg-ink"></div>
+          <p class="num text-3xl mb-4">III.</p>
+          <p class="text-[10px] tracking-[0.34em] uppercase text-gold mb-3">— Mandate —</p>
+          <p class="text-bone-2 text-sm leading-relaxed pr-4">Engagement only where we can produce defensible advantage. Otherwise, we decline.</p>
+        </div>
+        <div class="relative pt-0 md:pt-16">
+          <div class="hidden md:block absolute left-0 top-[36px] w-4 h-4 -translate-y-1/2 rotate-45 border border-gold bg-ink"></div>
+          <p class="num text-3xl mb-4">IV.</p>
+          <p class="text-[10px] tracking-[0.34em] uppercase text-gold mb-3">— Execution —</p>
+          <p class="text-bone-2 text-sm leading-relaxed pr-4">Partner-led delivery, on the ground, with a single point of accountability throughout.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== EDITORIAL QUOTE ============================== -->
+<section class="py-32 md:py-48 relative overflow-hidden">
+  <div class="container-x relative">
+    <div class="max-w-4xl mx-auto text-center relative">
+      <span class="quote-mark absolute -top-12 left-1/2 -translate-x-1/2">“</span>
+      <p class="font-display text-2xl md:text-[40px] leading-[1.2] text-bone tracking-tight relative">
+        In regulated trade, the difference between an <em class="italic gold-grad not-italic">operator</em> and an
+        <em class="italic gold-grad not-italic">advisor</em> is the willingness to be on the wire when the deal is closing.
+        <span class="block mt-6">That is the standard we hold.</span>
+      </p>
+      <div class="mt-14 flex items-center justify-center gap-5 text-bone-2">
+        <span class="w-12 h-px bg-gold/60"></span>
+        <span class="text-[10px] tracking-[0.4em] uppercase">Class One Advisors · Partners' Note</span>
+        <span class="w-12 h-px bg-gold/60"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CONTACT ============================== -->
+<section id="contact" class="py-28 md:py-40 bg-ink-2/70 border-t border-line/70 relative">
+  <div class="container-x">
+    <div class="grid grid-cols-12 gap-12">
+      <div class="col-span-12 lg:col-span-5">
+        <p class="sec-badge mb-8"><span class="bar"></span> 05 — Contact</p>
+        <h2 class="font-display text-bone text-3xl md:text-[52px] leading-[1.05] tracking-tight mb-12">
+          For qualified inquiries,<br />
+          <em class="italic gold-grad">contact us directly.</em>
+        </h2>
+        <p class="text-bone-2 text-lg font-light leading-relaxed mb-14 max-w-md">
+          Conversations are confidential by default. Please share enough to indicate fit; specifics
+          are exchanged only after initial qualification.
+        </p>
+
+        <div class="space-y-10">
+          <div>
+            <p class="text-[10px] tracking-[0.4em] uppercase text-mute mb-3">— Direct line —</p>
+            <a href="mailto:office@classoneadvisors.com" class="font-display text-xl md:text-2xl text-bone hover-line">office@classoneadvisors.com</a>
+          </div>
+          <div>
+            <p class="text-[10px] tracking-[0.4em] uppercase text-mute mb-3">— Secure correspondence —</p>
+            <p class="font-display text-xl md:text-2xl text-bone">Available upon request</p>
+          </div>
+          <div>
+            <p class="text-[10px] tracking-[0.4em] uppercase text-mute mb-3">— Offices —</p>
+            <p class="text-bone-2 text-lg font-display">Geneva &nbsp;✦&nbsp; Singapore &nbsp;✦&nbsp; Dubai</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-span-12 lg:col-span-6 lg:col-start-7">
+        <form class="border border-line bg-ink p-8 md:p-12 relative" onsubmit="event.preventDefault(); var b=this.querySelector('button'); b.innerText='Received — we will respond directly'; b.style.background='linear-gradient(120deg,#E7CD93,#C9A86A 50%,#8C7548)'; b.style.color='#07090F';">
+          <div class="absolute -top-px -left-px w-12 h-12 border-t border-l border-gold"></div>
+          <div class="absolute -bottom-px -right-px w-12 h-12 border-b border-r border-gold"></div>
+
+          <p class="text-[10px] tracking-[0.4em] uppercase text-gold mb-10 flex items-center gap-3">
+            <span class="w-6 h-px bg-gold"></span> Confidential Inquiry Form
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-2">
+            <div class="field">
+              <input type="text" required placeholder=" " id="f-name"/>
+              <label for="f-name">Full name</label>
+            </div>
+            <div class="field">
+              <input type="text" placeholder=" " id="f-org"/>
+              <label for="f-org">Organization</label>
+            </div>
+            <div class="field">
+              <input type="email" required placeholder=" " id="f-email"/>
+              <label for="f-email">Email</label>
+            </div>
+            <div class="field">
+              <input type="text" placeholder=" " id="f-jur"/>
+              <label for="f-jur">Jurisdiction</label>
+            </div>
+            <div class="field md:col-span-2 has-value">
+              <select id="f-engage">
+                <option class="bg-ink">— Select an area —</option>
+                <option class="bg-ink">Sourcing &amp; factory access</option>
+                <option class="bg-ink">Regulatory strategy</option>
+                <option class="bg-ink">Logistics &amp; execution</option>
+                <option class="bg-ink">Market entry / expansion</option>
+                <option class="bg-ink">Other (to be discussed)</option>
+              </select>
+              <label for="f-engage">Nature of engagement</label>
+            </div>
+            <div class="field md:col-span-2">
+              <textarea rows="3" placeholder=" " id="f-brief"></textarea>
+              <label for="f-brief">Brief — high level only</label>
+            </div>
+          </div>
+
+          <div class="mt-12 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <p class="text-xs text-mute leading-relaxed max-w-sm">
+              Your message is treated as confidential. We respond only to qualified inquiries, typically within 72 hours.
+            </p>
+            <button type="submit" class="btn-primary self-start md:self-auto">
+              Send Inquiry
+              <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="bg-ink border-t border-line/60 relative">
+  <div class="container-x py-16">
+    <!-- Big wordmark -->
+    <div class="text-center pb-12 border-b border-line/60">
+      <p class="font-display text-bone text-4xl md:text-6xl tracking-[0.08em]">CLASS <em class="italic gold-grad">ONE</em> ADVISORS</p>
+      <p class="text-[10px] tracking-[0.5em] uppercase text-mute mt-4">— Strategic Counsel · Global Reach · Confidential by Design —</p>
+    </div>
+
+    <div class="grid grid-cols-12 gap-10 mt-14">
+      <div class="col-span-12 md:col-span-5">
+        <div class="flex items-center gap-3 mb-5">
+          <span class="diamond"></span>
+          <span class="font-display text-2xl tracking-[0.08em]">CLASS ONE <em class="italic gold-grad">ADVISORS</em></span>
+        </div>
+        <p class="text-bone-2 text-sm leading-relaxed max-w-sm">
+          Strategic advisory at the intersection of international trade, regulatory compliance and operational execution.
+        </p>
+      </div>
+      <div class="col-span-6 md:col-span-3">
+        <p class="text-[10px] tracking-[0.4em] uppercase text-gold mb-5">— Practice —</p>
+        <ul class="space-y-3 text-bone-2 text-sm">
+          <li><a href="#capabilities" class="hover-line">Capabilities</a></li>
+          <li><a href="#approach" class="hover-line">Approach</a></li>
+          <li><a href="#positioning" class="hover-line">Positioning</a></li>
+          <li><a href="#engagement" class="hover-line">Engagement</a></li>
+        </ul>
+      </div>
+      <div class="col-span-6 md:col-span-4">
+        <p class="text-[10px] tracking-[0.4em] uppercase text-gold mb-5">— Office —</p>
+        <ul class="space-y-3 text-bone-2 text-sm">
+          <li>Geneva · Singapore · Dubai</li>
+          <li><a href="mailto:office@classoneadvisors.com" class="hover-line">office@classoneadvisors.com</a></li>
+          <li class="text-mute">By referral · By appointment</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="hairline my-12"></div>
+
+    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 text-[10px] tracking-[0.32em] uppercase text-mute">
+      <p>© <span id="yr">2026</span> Class One Advisors — All rights reserved.</p>
+      <div class="flex items-center gap-8">
+        <a href="#" class="hover-line">Legal</a>
+        <a href="#" class="hover-line">Confidentiality</a>
+        <a href="#" class="hover-line">Imprint</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================== SCRIPTS ============================== -->
+<script>
+  /* Year */
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  /* Preloader */
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      document.getElementById('preloader').classList.add('gone');
+      document.getElementById('hero-content').parentElement.classList.add('ready');
+      document.body.classList.add('ready');
+    }, 1700);
+  });
+
+  /* Top progress bar */
+  const progress = document.getElementById('progress');
+  const onScroll = () => {
+    const h = document.documentElement;
+    const pct = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+    progress.style.width = pct + '%';
+
+    /* Timeline fill */
+    const tl = document.getElementById('timelineFill');
+    if (tl) {
+      const sec = document.getElementById('engagement');
+      const r = sec.getBoundingClientRect();
+      const start = window.innerHeight * 0.7;
+      const end = -r.height + window.innerHeight * 0.3;
+      const p = Math.max(0, Math.min(1, (start - r.top) / (start - end)));
+      tl.style.width = (p * 100) + '%';
+    }
+
+    /* Compass parallax */
+    const c = document.getElementById('compass');
+    if (c) c.style.transform = `translateY(${window.scrollY * 0.15}px)`;
+  };
+  document.addEventListener('scroll', onScroll, { passive: true });
+
+  /* Reveal on scroll */
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('section, .draw-line, .cap-card').forEach(s => { s.classList.add('reveal'); io.observe(s); });
+
+  /* Particle dust */
+  (function () {
+    const wrap = document.getElementById('dust');
+    if (!wrap) return;
+    const N = 32;
+    for (let i = 0; i < N; i++) {
+      const s = document.createElement('span');
+      const dur = 14 + Math.random() * 16;
+      const delay = Math.random() * 18;
+      const left = Math.random() * 100;
+      const size = 1 + Math.random() * 2;
+      s.style.left = left + '%';
+      s.style.bottom = -Math.random() * 30 + 'vh';
+      s.style.width = s.style.height = size + 'px';
+      s.style.animationDuration = dur + 's';
+      s.style.animationDelay = delay + 's';
+      s.style.opacity = (0.4 + Math.random() * 0.5).toFixed(2);
+      wrap.appendChild(s);
+    }
+  })();
+
+  /* Counters */
+  const animateCount = (el) => {
+    const target = parseInt(el.dataset.count, 10);
+    const dur = 1600;
+    const start = performance.now();
+    const pad = (n) => String(n).padStart(2, '0');
+    const tick = (t) => {
+      const p = Math.min(1, (t - start) / dur);
+      const eased = 1 - Math.pow(1 - p, 3);
+      const v = Math.round(target * eased);
+      el.textContent = target >= 100 ? v : pad(v);
+      if (p < 1) requestAnimationFrame(tick);
+      else el.textContent = target >= 100 ? target : pad(target);
+    };
+    requestAnimationFrame(tick);
+  };
+  const countObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { animateCount(e.target); countObs.unobserve(e.target); } });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('[data-count]').forEach(el => countObs.observe(el));
+
+  /* Card 3D tilt */
+  document.querySelectorAll('[data-tilt]').forEach((el) => {
+    el.addEventListener('mousemove', (e) => {
+      const r = el.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      el.style.transform = `perspective(1000px) rotateX(${(-y * 4).toFixed(2)}deg) rotateY(${(x * 4).toFixed(2)}deg) translateY(-2px)`;
+    });
+    el.addEventListener('mouseleave', () => { el.style.transform = ''; });
+  });
+
+  /* Hero compass mouse parallax */
+  const heroSec = document.getElementById('top');
+  heroSec.addEventListener('mousemove', (e) => {
+    const r = heroSec.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    const c = document.getElementById('compass');
+    if (c) c.style.marginLeft = (x * 18).toFixed(1) + 'px';
+  });
+
+  /* Floating-label select fix — always keep label elevated for selects */
+  document.querySelectorAll('.field select').forEach(sel => {
+    sel.parentElement.classList.add('has-value');
+  });
+</script>
+
+</body>
+</html>
